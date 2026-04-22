@@ -1,0 +1,52 @@
+# Visual Studio and IDE metadata
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output directories
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+out/
+ipch/
+
+# Compiler and linker intermediates
+*.obj
+*.o
+*.ilk
+*.idb
+*.pdb
+*.pch
+*.lib
+*.exp
+*.log
+*.tlog
+*.recipe
+*.lastbuildstate
+
+# Visual C++ databases
+*.VC.db
+*.VC.opendb
+*.opendb
+*.ncb
+*.sdf
+*.opensdf
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
